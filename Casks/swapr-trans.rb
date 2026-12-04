@@ -1,6 +1,6 @@
 cask "swapr-trans" do
   version "1.0.6"
-  sha256 "acd0ac462eb0646ac5e5ecfb1b9195a0c284b49b773ec0f2a3663f0edb3c085f"
+  sha256 "2cb6ec6ef260369769e16405087ae3e158c9169c7f82a6085546d3378c1f8374"
 
   url "https://github.com/linrol/swapr-trans/releases/download/v#{version}/SwaprTrans-#{version}.dmg"
   name "SwaprTrans"
